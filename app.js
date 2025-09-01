@@ -4,9 +4,7 @@ const GITHUB_REPO = "Coding-Solutions";
 const LEETCODE_PATH = "Leetcode";
 const API_BASE = `https://api.github.com/repos/${GITHUB_USER}/${GITHUB_REPO}/contents/${LEETCODE_PATH}`;
 
-// 👉 Add your GitHub personal access token here
-// Generate from https://github.com/settings/tokens (fine-grained, read-only, public repos)
-const GITHUB_TOKEN = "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"; // replace with your token
+const GITHUB_TOKEN = // replace with your token
 
 let allGithubProblems = [];
 let leetcodeProblemMap = new Map();
@@ -192,3 +190,4 @@ document.addEventListener("DOMContentLoaded", () => {
     loadProblemDetail();
   }
 });
+
