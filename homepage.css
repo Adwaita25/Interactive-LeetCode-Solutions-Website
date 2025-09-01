@@ -1,0 +1,218 @@
+.main-content {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 30px;
+  padding: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ==============================
+   Profile Column
+   ============================== */
+.profile-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile-avatar {
+  width: 60px;
+  height: 60px;
+  background-color: #ccc;
+  border-radius: 50%;
+}
+
+.profile-info h3 {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.profile-info p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.edit-profile-btn {
+  background-color: #e9ecef;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.stats-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Progress Ring */
+.progress-ring-container {
+  width: 120px;
+  height: 120px;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.progress-svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  position: absolute;
+}
+
+.progress-bg {
+  stroke-width: 10;
+  stroke: #e0e0e0;
+  fill: transparent;
+}
+
+.progress-bar {
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke: #3498db;
+  fill: transparent;
+  transition: stroke-dashoffset 0.5s ease-in-out;
+}
+
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.solved-count {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.total-count {
+  font-size: 1.2rem;
+  color: #888;
+}
+
+.solved-label {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: -5px;
+}
+
+/* Difficulty Badges */
+.difficulty-badges {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+.badge {
+  background-color: #e9ecef;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+}
+
+.easy-badge { background-color: #e6f7ea; color: #52c41a; }
+.medium-badge { background-color: #fffbe6; color: #faad14; }
+.hard-badge { background-color: #fff1f0; color: #f5222d; }
+.badge span:first-child { font-size: 0.8rem; }
+.badge span:last-child { font-size: 1.1rem; font-weight: 700; }
+
+/* ==============================
+   Problems List Column
+   ============================== */
+.problems-column {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.problems-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.search-and-filter {
+  display: flex;
+  gap: 10px;
+}
+
+.search-and-filter input,
+.search-and-filter select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.solution-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.problem-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8f8f8;
+  padding: 15px 20px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+  text-decoration: none;
+  color: inherit;
+}
+
+.problem-item:hover {
+  background-color: #f0f0f0;
+}
+
+.problem-item .title {
+  font-weight: 500;
+}
+
+.problem-item .difficulty {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.easy { color: #52c41a; }
+.medium { color: #faad14; }
+.hard { color: #f5222d; }
+
+/* ==============================
+   Responsive
+   ============================== */
+@media (max-width: 900px) {
+  .main-content {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adwaita’s LeetCode Archive</title>
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="homepage.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="main-content">
+    <aside class="profile-column">
+      <div class="card profile-card">
+        <div class="profile-header">
+          <div class="profile-avatar"></div>
+          <div class="profile-info">
+            <h3>Adwaita Tulsyan</h3>
+            <p>Adwaita_257</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card stats-card">
+        <div class="progress-ring-container">
+          <div class="progress-ring">
+            <svg class="progress-svg">
+              <circle class="progress-bg" cx="60" cy="60" r="52"></circle>
+              <circle class="progress-bar" cx="60" cy="60" r="52" stroke-dasharray="0" stroke-dashoffset="0"></circle>
+            </svg>
+            <div class="progress-text">
+              <span id="solved-count" class="solved-count">0</span>
+              <span id="total-count" class="total-count">/0</span>
+              <div class="solved-label">Solved</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="difficulty-badges">
+          <div class="badge easy-badge">
+            <span>Easy</span>
+            <span id="easy-count">0</span>
+          </div>
+          <div class="badge medium-badge">
+            <span>Medium</span>
+            <span id="medium-count">0</span>
+          </div>
+          <div class="badge hard-badge">
+            <span>Hard</span>
+            <span id="hard-count">0</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="problems-column">
+      <div class="problems-header">
+        <h2 class="section-title">All Problems</h2>
+        <div class="search-and-filter">
+          <input id="search" type="text" placeholder="Search..." />
+          <select id="difficulty-filter">
+            <option value="all">All</option>
+            <option value="Easy">Easy</option>
+            <option value="Medium">Medium</option>
+            <option value="Hard">Hard</option>
+          </select>
+        </div>
+      </div>
+      <div id="loading" class="state-message">Loading problems...</div>
+      <div id="error" class="state-message" style="display:none;">Could not load problems.</div>
+      <div id="problems-list" class="solution-list"></div>
+    </main>
+  </div>
+
+  <template id="problem-item-template">
+    <a href="#" class="problem-item">
+      <div>
+        <div class="title"></div>
+        <div class="difficulty"></div>
+      </div>
+      <div class="chevron">›</div>
+    </a>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

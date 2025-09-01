@@ -1,0 +1,38 @@
+/* ==============================
+   Problem Details Page Styles
+   ============================== */
+.problem-details-container {
+    padding: 30px;
+}
+
+.problem-content-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+/* On medium to large screens, apply the two-column layout */
+@media (min-width: 768px) {
+    .problem-content-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.problem-card h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.solution-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+/* Ensure the code block content wraps to prevent overflow */
+pre, code {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9rem;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
